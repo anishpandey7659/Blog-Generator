@@ -1,0 +1,11 @@
+langchain
+langgraph
+langchain-openai
+langchain-core
+pydantic
+tavily-python
+langchain-community
+langchain-groq
+python-dotenv
+pandas
+streamlit
